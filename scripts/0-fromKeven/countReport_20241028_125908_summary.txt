@@ -1,0 +1,3 @@
+Total Circled Count: 16212
+Total Train Count: 16192
+Total Uncircled Count: 7161

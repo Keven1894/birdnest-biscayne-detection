@@ -1,0 +1,6391 @@
+Folder: 20100114_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100114_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100114_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100114_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100114_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100114_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100218_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100218_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100218_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100218_BISC_BirdFlight, Location: Other
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100218_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100218_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100218_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100319_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100319_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100319_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100319_BISC_BirdFlight, Location: Other
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100319_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100319_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100319_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100430_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 36
+  Uncircled Match: False
+----------------------------------------
+Folder: 20100430_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 32
+  Uncircled Match: False
+----------------------------------------
+Folder: 20100430_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100430_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 45
+  Uncircled Match: False
+----------------------------------------
+Folder: 20100430_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 11
+  Uncircled Match: False
+----------------------------------------
+Folder: 20100430_BISC_BirdFlight, Location: WEAR
+  Circled Count: 3
+  Train Count: 0
+  Circled-Train Match: False
+  Uncircled Count: 32
+  Uncircled Match: False
+----------------------------------------
+Folder: 20100527_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100527_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100527_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100527_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100527_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100527_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100625_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100625_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100625_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100625_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100625_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100625_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100730_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100730_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100730_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100730_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100730_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100730_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100827_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100827_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100827_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100827_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100827_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100827_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100924_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100924_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100924_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100924_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100924_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20100924_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101027_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101027_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101027_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101027_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101027_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101027_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101130_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101130_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101130_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101130_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101130_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101130_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101217_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101217_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101217_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101217_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101217_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20101217_BISC_BirdFlight, Location: WEAR
+  Circled Count: 1
+  Train Count: 0
+  Circled-Train Match: False
+  Uncircled Count: 0
+  Uncircled Match: False
+----------------------------------------
+Folder: 20110119_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110119_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110119_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110119_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110119_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110119_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110217_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110217_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110217_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110217_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110217_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110217_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110323_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110323_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110323_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110323_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110323_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110323_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110419_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110419_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110419_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110419_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110419_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110419_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110524_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110524_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110524_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110524_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110524_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110524_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110630_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110630_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110630_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110630_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110630_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110630_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110729_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110729_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110729_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110729_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110729_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110729_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110829_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110829_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110829_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110829_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110829_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110829_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110923_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110923_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110923_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110923_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110923_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20110923_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111025_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111025_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111025_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111025_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111025_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111025_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111122_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111122_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111122_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111122_BISC_BirdFlight, Location: Other
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111122_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111122_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111122_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111220_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111220_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111220_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111220_BISC_BirdFlight, Location: Other
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111220_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111220_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20111220_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120216_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120216_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120216_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120216_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120216_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120216_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120314_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120314_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120314_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120314_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120314_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120314_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120425_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120425_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120425_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120425_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120425_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120425_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120612_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120612_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120612_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120612_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120612_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120612_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120720_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120720_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120720_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120720_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120720_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120720_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120926_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120926_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120926_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120926_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120926_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20120926_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20121106_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20121106_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20121106_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20121106_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20121106_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20121106_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20121205_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20121205_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20121205_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20121205_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20121205_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20121205_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130225_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 49
+  Uncircled Match: False
+----------------------------------------
+Folder: 20130225_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 38
+  Uncircled Match: False
+----------------------------------------
+Folder: 20130225_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130225_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 34
+  Uncircled Match: False
+----------------------------------------
+Folder: 20130225_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 31
+  Uncircled Match: False
+----------------------------------------
+Folder: 20130225_BISC_BirdFlight, Location: WEAR
+  Circled Count: 1
+  Train Count: 0
+  Circled-Train Match: False
+  Uncircled Count: 25
+  Uncircled Match: False
+----------------------------------------
+Folder: 20130321_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130321_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130321_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130321_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130321_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130321_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130418_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130418_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130418_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130418_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130418_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130418_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130619_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130619_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130619_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130619_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130619_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130619_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130719_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130719_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130719_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130719_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130719_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130719_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130814_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130814_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130814_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130814_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130814_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130814_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130913_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130913_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130913_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130913_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130913_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20130913_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20131219_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20131219_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20131219_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20131219_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20131219_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20131219_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150126_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150126_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150126_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150126_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150126_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150223_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150223_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150223_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150223_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150223_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150223_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150324_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150324_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150324_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150324_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150324_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150324_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150417_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150417_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150417_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150417_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150417_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150417_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150603_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150603_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150603_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150603_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150603_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150603_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150723_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150723_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150723_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150723_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150723_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150723_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150825_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150825_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150825_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150825_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150825_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150825_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150922_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150922_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150922_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150922_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150922_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20150922_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20151029_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20151029_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20151029_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20151029_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20151029_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20151029_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20151230_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20151230_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20151230_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20151230_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20151230_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20151230_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160125_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160125_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160125_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160125_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160125_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160125_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160304_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160304_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160304_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160304_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160304_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160304_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160304_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160330_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160330_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160330_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160330_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160330_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160330_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160603_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160603_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160603_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160603_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160603_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160603_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160603_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170925_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170925_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170925_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170925_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170925_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170925_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170925_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20170925_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171031_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171031_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171031_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171031_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171031_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171031_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171031_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171031_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171122_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171122_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171122_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171122_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171122_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171122_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171122_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171122_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171214_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171214_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171214_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171214_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171214_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171214_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171214_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20171214_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180119_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180119_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180119_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180119_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180119_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180119_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180119_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180119_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180226_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180226_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180226_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180226_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180226_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180226_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180226_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180226_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180410_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180410_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180410_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180410_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180410_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180410_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180410_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180410_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180524_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180524_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180524_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180524_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180524_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180524_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180524_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180524_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180524_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180620_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180620_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180620_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180620_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180620_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180620_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180620_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180620_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180620_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180725_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180725_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180725_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180725_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180725_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180725_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180725_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180725_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180725_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180823_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180823_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180823_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180823_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180823_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180823_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180823_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180823_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180823_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180921_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180921_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180921_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180921_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180921_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180921_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180921_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180921_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20180921_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181024_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181024_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181024_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181024_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181024_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181024_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181024_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181024_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181024_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181115_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181115_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181115_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181115_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181115_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181115_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181115_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181115_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181115_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181219_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181219_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181219_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181219_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181219_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181219_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181219_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181219_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20181219_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190215_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190215_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190215_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190215_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190215_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190215_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190215_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190215_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190215_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190424_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190424_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190424_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190424_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190424_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190424_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190424_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190424_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190424_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190522_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190522_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190522_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190522_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190522_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190522_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190522_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190522_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190522_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190613_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190613_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190613_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190613_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190613_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190613_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190613_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190613_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190613_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190724_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190724_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190724_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190724_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190724_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190724_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190724_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190724_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190724_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190815_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190815_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190815_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190815_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190815_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190815_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190815_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190815_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190815_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190918_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190918_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190918_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190918_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190918_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190918_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190918_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190918_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20190918_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20191205_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20191205_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20191205_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20191205_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20191205_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20191205_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20191205_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20191205_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20191205_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200115_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200115_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200115_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200115_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200115_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200115_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200115_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200115_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200115_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200218_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200218_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200218_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200218_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200218_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200218_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200218_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200218_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200218_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200313_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200313_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200313_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200313_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200313_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200313_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200313_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200313_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20200313_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201022_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201022_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201022_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201022_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201022_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201022_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201022_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201022_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201022_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201125_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201125_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201125_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201125_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201125_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201125_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201125_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201125_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201125_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201216_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201216_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201216_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201216_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201216_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201216_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201216_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201216_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20201216_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210113_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210113_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210113_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210113_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210113_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210113_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210113_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210113_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210113_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210217_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210217_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210217_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210217_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210217_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210217_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210217_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210217_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210217_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210323_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210323_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210323_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210323_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210323_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210323_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210323_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210323_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210323_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210415_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210415_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210415_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210415_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210415_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210415_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210415_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210415_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210415_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210722_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210722_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210722_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210722_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210722_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210722_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210722_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210722_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210722_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210817_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210817_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210817_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210817_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210817_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210817_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210817_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210817_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210817_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210916_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210916_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210916_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210916_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210916_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210916_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210916_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210916_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20210916_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211028_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211028_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211028_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211028_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211028_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211028_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211028_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211028_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211028_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211119_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211119_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211119_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211119_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211119_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211119_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211119_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211119_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20211119_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220326_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220326_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220326_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220326_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220326_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220326_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220326_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220326_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220326_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220418_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220418_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220418_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220418_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220418_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220418_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220418_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220418_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220418_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220614_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220614_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220614_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220614_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220614_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220614_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220614_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220614_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220614_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220714_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220714_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220714_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220714_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220714_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220714_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220714_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220714_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220714_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220902_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220902_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220902_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220902_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220902_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220902_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220902_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220902_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220902_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220922_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220922_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220922_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220922_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220922_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220922_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220922_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220922_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20220922_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221018_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221018_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221018_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221018_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221018_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221018_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221018_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221018_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221018_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221116_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221116_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221116_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221116_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221116_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221116_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221116_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221116_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221116_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221216_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221216_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221216_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221216_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221216_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221216_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221216_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221216_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20221216_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230120_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230120_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230120_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230120_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230120_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230120_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230120_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230120_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230120_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230322_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 11
+  Uncircled Match: False
+----------------------------------------
+Folder: 20230322_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 15
+  Uncircled Match: False
+----------------------------------------
+Folder: 20230322_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 36
+  Uncircled Match: False
+----------------------------------------
+Folder: 20230322_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 7
+  Uncircled Match: False
+----------------------------------------
+Folder: 20230322_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 13
+  Uncircled Match: False
+----------------------------------------
+Folder: 20230322_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 1
+  Uncircled Match: False
+----------------------------------------
+Folder: 20230322_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 25
+  Uncircled Match: False
+----------------------------------------
+Folder: 20230322_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 33
+  Uncircled Match: False
+----------------------------------------
+Folder: 20230322_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 5
+  Uncircled Match: False
+----------------------------------------
+Folder: 20230424_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230424_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230424_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230424_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230424_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230424_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230424_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230424_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230424_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230519_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230519_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230519_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230519_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230519_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230519_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230519_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230519_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230519_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230615_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230615_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230615_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230615_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230615_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230615_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230615_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230615_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230615_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230714_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230714_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230714_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230714_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230714_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230714_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230714_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230714_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230714_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230825_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230825_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230825_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230825_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230825_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230825_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230825_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230825_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230825_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230913_BISC_BirdFlight, Location: ARKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230913_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230913_BISC_BirdFlight, Location: KIBA
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230913_BISC_BirdFlight, Location: KRIS
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230913_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230913_BISC_BirdFlight, Location: RAG4
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230913_BISC_BirdFlight, Location: RAKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230913_BISC_BirdFlight, Location: SOKE
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------
+Folder: 20230913_BISC_BirdFlight, Location: WEAR
+  Circled Count: 0
+  Train Count: 0
+  Circled-Train Match: True
+  Uncircled Count: 0
+  Uncircled Match: True
+----------------------------------------

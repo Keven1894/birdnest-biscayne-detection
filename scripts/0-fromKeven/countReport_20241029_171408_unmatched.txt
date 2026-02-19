@@ -1,0 +1,1298 @@
+Folders with unmatched Circled and Uncircled counts:
+
+Folder: 20090717_BISC_BirdFlight, Location: SOKE
+  Circled Count: 41
+  Uncircled Count: 43
+----------------------------------------
+Folder: 20090717_BISC_BirdFlight, Location: WEAR
+  Circled Count: 2
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20100527_BISC_BirdFlight, Location: ARKE
+  Circled Count: 54
+  Uncircled Count: 45
+----------------------------------------
+Folder: 20100527_BISC_BirdFlight, Location: MAKE
+  Circled Count: 0
+  Uncircled Count: 1
+----------------------------------------
+Folder: 20101130_BISC_BirdFlight, Location: ARKE
+  Circled Count: 6
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20101130_BISC_BirdFlight, Location: JOLA
+  Circled Count: 19
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20101130_BISC_BirdFlight, Location: RAKE
+  Circled Count: 7
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20101130_BISC_BirdFlight, Location: SOKE
+  Circled Count: 2
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20101130_BISC_BirdFlight, Location: WEAR
+  Circled Count: 5
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20101217_BISC_BirdFlight, Location: ARKE
+  Circled Count: 6
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20101217_BISC_BirdFlight, Location: JOLA
+  Circled Count: 14
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20101217_BISC_BirdFlight, Location: RAKE
+  Circled Count: 7
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20101217_BISC_BirdFlight, Location: SOKE
+  Circled Count: 6
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20101217_BISC_BirdFlight, Location: WEAR
+  Circled Count: 4
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110119_BISC_BirdFlight, Location: ARKE
+  Circled Count: 26
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110119_BISC_BirdFlight, Location: JOLA
+  Circled Count: 39
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110119_BISC_BirdFlight, Location: RAKE
+  Circled Count: 13
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110119_BISC_BirdFlight, Location: SOKE
+  Circled Count: 18
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110119_BISC_BirdFlight, Location: WEAR
+  Circled Count: 8
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110217_BISC_BirdFlight, Location: ARKE
+  Circled Count: 21
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110217_BISC_BirdFlight, Location: JOLA
+  Circled Count: 64
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110217_BISC_BirdFlight, Location: MAKE
+  Circled Count: 3
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110217_BISC_BirdFlight, Location: RAKE
+  Circled Count: 27
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110217_BISC_BirdFlight, Location: SOKE
+  Circled Count: 23
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110217_BISC_BirdFlight, Location: WEAR
+  Circled Count: 21
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110323_BISC_BirdFlight, Location: ARKE
+  Circled Count: 51
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110323_BISC_BirdFlight, Location: JOLA
+  Circled Count: 49
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110323_BISC_BirdFlight, Location: MAKE
+  Circled Count: 2
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110323_BISC_BirdFlight, Location: RAKE
+  Circled Count: 43
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110323_BISC_BirdFlight, Location: SOKE
+  Circled Count: 48
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110323_BISC_BirdFlight, Location: WEAR
+  Circled Count: 30
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110419_BISC_BirdFlight, Location: ARKE
+  Circled Count: 39
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110419_BISC_BirdFlight, Location: JOLA
+  Circled Count: 37
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110419_BISC_BirdFlight, Location: MAKE
+  Circled Count: 22
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110419_BISC_BirdFlight, Location: RAKE
+  Circled Count: 25
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110419_BISC_BirdFlight, Location: SOKE
+  Circled Count: 19
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110419_BISC_BirdFlight, Location: WEAR
+  Circled Count: 36
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110524_BISC_BirdFlight, Location: ARKE
+  Circled Count: 60
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110524_BISC_BirdFlight, Location: JOLA
+  Circled Count: 50
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110524_BISC_BirdFlight, Location: MAKE
+  Circled Count: 34
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110524_BISC_BirdFlight, Location: RAKE
+  Circled Count: 31
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110524_BISC_BirdFlight, Location: SOKE
+  Circled Count: 41
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110524_BISC_BirdFlight, Location: WEAR
+  Circled Count: 24
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110630_BISC_BirdFlight, Location: ARKE
+  Circled Count: 48
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110630_BISC_BirdFlight, Location: JOLA
+  Circled Count: 24
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110630_BISC_BirdFlight, Location: MAKE
+  Circled Count: 42
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110630_BISC_BirdFlight, Location: RAKE
+  Circled Count: 30
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110630_BISC_BirdFlight, Location: SOKE
+  Circled Count: 18
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110630_BISC_BirdFlight, Location: WEAR
+  Circled Count: 15
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110729_BISC_BirdFlight, Location: ARKE
+  Circled Count: 58
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110729_BISC_BirdFlight, Location: JOLA
+  Circled Count: 16
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110729_BISC_BirdFlight, Location: MAKE
+  Circled Count: 18
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110729_BISC_BirdFlight, Location: RAKE
+  Circled Count: 44
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110729_BISC_BirdFlight, Location: SOKE
+  Circled Count: 16
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110729_BISC_BirdFlight, Location: WEAR
+  Circled Count: 2
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110829_BISC_BirdFlight, Location: ARKE
+  Circled Count: 96
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110829_BISC_BirdFlight, Location: JOLA
+  Circled Count: 31
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110829_BISC_BirdFlight, Location: MAKE
+  Circled Count: 14
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110829_BISC_BirdFlight, Location: RAKE
+  Circled Count: 26
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110829_BISC_BirdFlight, Location: SOKE
+  Circled Count: 22
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110923_BISC_BirdFlight, Location: ARKE
+  Circled Count: 27
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110923_BISC_BirdFlight, Location: JOLA
+  Circled Count: 10
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110923_BISC_BirdFlight, Location: MAKE
+  Circled Count: 12
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110923_BISC_BirdFlight, Location: RAKE
+  Circled Count: 15
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110923_BISC_BirdFlight, Location: SOKE
+  Circled Count: 12
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20110923_BISC_BirdFlight, Location: WEAR
+  Circled Count: 5
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111025_BISC_BirdFlight, Location: ARKE
+  Circled Count: 3
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111025_BISC_BirdFlight, Location: JOLA
+  Circled Count: 10
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111025_BISC_BirdFlight, Location: MAKE
+  Circled Count: 2
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111025_BISC_BirdFlight, Location: RAKE
+  Circled Count: 26
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111025_BISC_BirdFlight, Location: SOKE
+  Circled Count: 19
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111122_BISC_BirdFlight, Location: ARKE
+  Circled Count: 14
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111122_BISC_BirdFlight, Location: JOLA
+  Circled Count: 32
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111122_BISC_BirdFlight, Location: MAKE
+  Circled Count: 7
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111122_BISC_BirdFlight, Location: RAKE
+  Circled Count: 41
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111122_BISC_BirdFlight, Location: SOKE
+  Circled Count: 13
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111122_BISC_BirdFlight, Location: WEAR
+  Circled Count: 5
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111220_BISC_BirdFlight, Location: ARKE
+  Circled Count: 9
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111220_BISC_BirdFlight, Location: JOLA
+  Circled Count: 42
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111220_BISC_BirdFlight, Location: MAKE
+  Circled Count: 2
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111220_BISC_BirdFlight, Location: RAKE
+  Circled Count: 28
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111220_BISC_BirdFlight, Location: SOKE
+  Circled Count: 17
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20111220_BISC_BirdFlight, Location: WEAR
+  Circled Count: 7
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120216_BISC_BirdFlight, Location: ARKE
+  Circled Count: 22
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120216_BISC_BirdFlight, Location: JOLA
+  Circled Count: 41
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120216_BISC_BirdFlight, Location: RAKE
+  Circled Count: 33
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120216_BISC_BirdFlight, Location: SOKE
+  Circled Count: 21
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120314_BISC_BirdFlight, Location: ARKE
+  Circled Count: 22
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120314_BISC_BirdFlight, Location: JOLA
+  Circled Count: 16
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120314_BISC_BirdFlight, Location: RAKE
+  Circled Count: 40
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120314_BISC_BirdFlight, Location: SOKE
+  Circled Count: 15
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120314_BISC_BirdFlight, Location: WEAR
+  Circled Count: 6
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120425_BISC_BirdFlight, Location: ARKE
+  Circled Count: 6
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120425_BISC_BirdFlight, Location: JOLA
+  Circled Count: 11
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120425_BISC_BirdFlight, Location: RAKE
+  Circled Count: 16
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120425_BISC_BirdFlight, Location: SOKE
+  Circled Count: 23
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120425_BISC_BirdFlight, Location: WEAR
+  Circled Count: 10
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120612_BISC_BirdFlight, Location: ARKE
+  Circled Count: 50
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120612_BISC_BirdFlight, Location: JOLA
+  Circled Count: 23
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120612_BISC_BirdFlight, Location: MAKE
+  Circled Count: 21
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120612_BISC_BirdFlight, Location: RAKE
+  Circled Count: 28
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120612_BISC_BirdFlight, Location: SOKE
+  Circled Count: 25
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120612_BISC_BirdFlight, Location: WEAR
+  Circled Count: 28
+  Uncircled Count: 5
+----------------------------------------
+Folder: 20120720_BISC_BirdFlight, Location: ARKE
+  Circled Count: 32
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120720_BISC_BirdFlight, Location: JOLA
+  Circled Count: 28
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120720_BISC_BirdFlight, Location: RAKE
+  Circled Count: 27
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120720_BISC_BirdFlight, Location: SOKE
+  Circled Count: 29
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120720_BISC_BirdFlight, Location: WEAR
+  Circled Count: 10
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120926_BISC_BirdFlight, Location: ARKE
+  Circled Count: 18
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120926_BISC_BirdFlight, Location: JOLA
+  Circled Count: 18
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120926_BISC_BirdFlight, Location: MAKE
+  Circled Count: 3
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120926_BISC_BirdFlight, Location: RAKE
+  Circled Count: 58
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120926_BISC_BirdFlight, Location: SOKE
+  Circled Count: 21
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20120926_BISC_BirdFlight, Location: WEAR
+  Circled Count: 7
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20121106_BISC_BirdFlight, Location: ARKE
+  Circled Count: 9
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20121106_BISC_BirdFlight, Location: JOLA
+  Circled Count: 29
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20121106_BISC_BirdFlight, Location: MAKE
+  Circled Count: 1
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20121106_BISC_BirdFlight, Location: RAKE
+  Circled Count: 66
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20121106_BISC_BirdFlight, Location: SOKE
+  Circled Count: 18
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20121106_BISC_BirdFlight, Location: WEAR
+  Circled Count: 5
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20121205_BISC_BirdFlight, Location: ARKE
+  Circled Count: 12
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20121205_BISC_BirdFlight, Location: JOLA
+  Circled Count: 37
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20121205_BISC_BirdFlight, Location: MAKE
+  Circled Count: 1
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20121205_BISC_BirdFlight, Location: RAKE
+  Circled Count: 27
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20121205_BISC_BirdFlight, Location: SOKE
+  Circled Count: 21
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20121205_BISC_BirdFlight, Location: WEAR
+  Circled Count: 9
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130321_BISC_BirdFlight, Location: ARKE
+  Circled Count: 20
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130321_BISC_BirdFlight, Location: JOLA
+  Circled Count: 20
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130321_BISC_BirdFlight, Location: RAKE
+  Circled Count: 30
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130321_BISC_BirdFlight, Location: SOKE
+  Circled Count: 32
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130321_BISC_BirdFlight, Location: WEAR
+  Circled Count: 32
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130418_BISC_BirdFlight, Location: ARKE
+  Circled Count: 10
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130418_BISC_BirdFlight, Location: JOLA
+  Circled Count: 25
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130418_BISC_BirdFlight, Location: RAKE
+  Circled Count: 34
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130418_BISC_BirdFlight, Location: SOKE
+  Circled Count: 27
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130418_BISC_BirdFlight, Location: WEAR
+  Circled Count: 13
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130619_BISC_BirdFlight, Location: ARKE
+  Circled Count: 42
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130619_BISC_BirdFlight, Location: JOLA
+  Circled Count: 24
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130619_BISC_BirdFlight, Location: RAKE
+  Circled Count: 23
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130619_BISC_BirdFlight, Location: SOKE
+  Circled Count: 38
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130619_BISC_BirdFlight, Location: WEAR
+  Circled Count: 20
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130719_BISC_BirdFlight, Location: ARKE
+  Circled Count: 47
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130719_BISC_BirdFlight, Location: JOLA
+  Circled Count: 17
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130719_BISC_BirdFlight, Location: RAKE
+  Circled Count: 41
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130719_BISC_BirdFlight, Location: SOKE
+  Circled Count: 27
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130719_BISC_BirdFlight, Location: WEAR
+  Circled Count: 21
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130814_BISC_BirdFlight, Location: ARKE
+  Circled Count: 57
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130814_BISC_BirdFlight, Location: JOLA
+  Circled Count: 20
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130814_BISC_BirdFlight, Location: RAKE
+  Circled Count: 33
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130814_BISC_BirdFlight, Location: SOKE
+  Circled Count: 30
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130814_BISC_BirdFlight, Location: WEAR
+  Circled Count: 4
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130913_BISC_BirdFlight, Location: ARKE
+  Circled Count: 40
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130913_BISC_BirdFlight, Location: JOLA
+  Circled Count: 20
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130913_BISC_BirdFlight, Location: RAKE
+  Circled Count: 28
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20130913_BISC_BirdFlight, Location: SOKE
+  Circled Count: 19
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20131219_BISC_BirdFlight, Location: ARKE
+  Circled Count: 13
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20131219_BISC_BirdFlight, Location: JOLA
+  Circled Count: 21
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20131219_BISC_BirdFlight, Location: RAKE
+  Circled Count: 63
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20131219_BISC_BirdFlight, Location: SOKE
+  Circled Count: 25
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20131219_BISC_BirdFlight, Location: WEAR
+  Circled Count: 4
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150126_BISC_BirdFlight, Location: SOKE
+  Circled Count: 24
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150126_BISC_BirdFlight, Location: WEAR
+  Circled Count: 2
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150223_BISC_BirdFlight, Location: ARKE
+  Circled Count: 11
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150223_BISC_BirdFlight, Location: JOLA
+  Circled Count: 27
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150223_BISC_BirdFlight, Location: RAKE
+  Circled Count: 39
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150223_BISC_BirdFlight, Location: SOKE
+  Circled Count: 30
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150223_BISC_BirdFlight, Location: WEAR
+  Circled Count: 2
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150324_BISC_BirdFlight, Location: ARKE
+  Circled Count: 5
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150324_BISC_BirdFlight, Location: JOLA
+  Circled Count: 12
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150324_BISC_BirdFlight, Location: RAKE
+  Circled Count: 34
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150324_BISC_BirdFlight, Location: SOKE
+  Circled Count: 26
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150324_BISC_BirdFlight, Location: WEAR
+  Circled Count: 6
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150723_BISC_BirdFlight, Location: ARKE
+  Circled Count: 61
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150723_BISC_BirdFlight, Location: JOLA
+  Circled Count: 41
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150723_BISC_BirdFlight, Location: MAKE
+  Circled Count: 11
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150723_BISC_BirdFlight, Location: RAKE
+  Circled Count: 44
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150723_BISC_BirdFlight, Location: SOKE
+  Circled Count: 54
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150723_BISC_BirdFlight, Location: WEAR
+  Circled Count: 8
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150825_BISC_BirdFlight, Location: ARKE
+  Circled Count: 35
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150825_BISC_BirdFlight, Location: JOLA
+  Circled Count: 41
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150825_BISC_BirdFlight, Location: MAKE
+  Circled Count: 19
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150825_BISC_BirdFlight, Location: RAKE
+  Circled Count: 53
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150825_BISC_BirdFlight, Location: SOKE
+  Circled Count: 42
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150922_BISC_BirdFlight, Location: ARKE
+  Circled Count: 16
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150922_BISC_BirdFlight, Location: JOLA
+  Circled Count: 25
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150922_BISC_BirdFlight, Location: MAKE
+  Circled Count: 1
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150922_BISC_BirdFlight, Location: RAKE
+  Circled Count: 30
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20150922_BISC_BirdFlight, Location: SOKE
+  Circled Count: 45
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20151029_BISC_BirdFlight, Location: ARKE
+  Circled Count: 6
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20151029_BISC_BirdFlight, Location: JOLA
+  Circled Count: 18
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20151029_BISC_BirdFlight, Location: MAKE
+  Circled Count: 4
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20151029_BISC_BirdFlight, Location: RAKE
+  Circled Count: 23
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20151029_BISC_BirdFlight, Location: SOKE
+  Circled Count: 34
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20151230_BISC_BirdFlight, Location: ARKE
+  Circled Count: 4
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20151230_BISC_BirdFlight, Location: JOLA
+  Circled Count: 26
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20151230_BISC_BirdFlight, Location: RAKE
+  Circled Count: 48
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20151230_BISC_BirdFlight, Location: SOKE
+  Circled Count: 44
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20151230_BISC_BirdFlight, Location: WEAR
+  Circled Count: 2
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160125_BISC_BirdFlight, Location: ARKE
+  Circled Count: 9
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160125_BISC_BirdFlight, Location: JOLA
+  Circled Count: 38
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160125_BISC_BirdFlight, Location: RAKE
+  Circled Count: 44
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160125_BISC_BirdFlight, Location: SOKE
+  Circled Count: 37
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160125_BISC_BirdFlight, Location: WEAR
+  Circled Count: 7
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160304_BISC_BirdFlight, Location: ARKE
+  Circled Count: 13
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160304_BISC_BirdFlight, Location: JOLA
+  Circled Count: 43
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160304_BISC_BirdFlight, Location: RAKE
+  Circled Count: 41
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160304_BISC_BirdFlight, Location: SOKE
+  Circled Count: 30
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160304_BISC_BirdFlight, Location: WEAR
+  Circled Count: 13
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160330_BISC_BirdFlight, Location: ARKE
+  Circled Count: 40
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160330_BISC_BirdFlight, Location: JOLA
+  Circled Count: 45
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160330_BISC_BirdFlight, Location: RAKE
+  Circled Count: 37
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160330_BISC_BirdFlight, Location: SOKE
+  Circled Count: 22
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160330_BISC_BirdFlight, Location: WEAR
+  Circled Count: 20
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160603_BISC_BirdFlight, Location: ARKE
+  Circled Count: 49
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160603_BISC_BirdFlight, Location: JOLA
+  Circled Count: 30
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160603_BISC_BirdFlight, Location: KIBA
+  Circled Count: 32
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160603_BISC_BirdFlight, Location: MAKE
+  Circled Count: 16
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160603_BISC_BirdFlight, Location: RAKE
+  Circled Count: 37
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160603_BISC_BirdFlight, Location: SOKE
+  Circled Count: 40
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160603_BISC_BirdFlight, Location: WEAR
+  Circled Count: 25
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: ARKE
+  Circled Count: 47
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: JOLA
+  Circled Count: 42
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: KIBA
+  Circled Count: 30
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: KRIS
+  Circled Count: 10
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: MAKE
+  Circled Count: 26
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: RAKE
+  Circled Count: 53
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: SOKE
+  Circled Count: 38
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160721_BISC_BirdFlight, Location: WEAR
+  Circled Count: 62
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: ARKE
+  Circled Count: 26
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: JOLA
+  Circled Count: 22
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: KIBA
+  Circled Count: 48
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: KRIS
+  Circled Count: 14
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: MAKE
+  Circled Count: 28
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: RAKE
+  Circled Count: 44
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: SOKE
+  Circled Count: 32
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160818_BISC_BirdFlight, Location: WEAR
+  Circled Count: 9
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: ARKE
+  Circled Count: 20
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: JOLA
+  Circled Count: 45
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: KIBA
+  Circled Count: 54
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: KRIS
+  Circled Count: 18
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: MAKE
+  Circled Count: 32
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: RAKE
+  Circled Count: 46
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: SOKE
+  Circled Count: 36
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20160913_BISC_BirdFlight, Location: WEAR
+  Circled Count: 2
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: ARKE
+  Circled Count: 5
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: JOLA
+  Circled Count: 7
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: KIBA
+  Circled Count: 22
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: KRIS
+  Circled Count: 9
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: MAKE
+  Circled Count: 8
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: RAKE
+  Circled Count: 22
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161021_BISC_BirdFlight, Location: SOKE
+  Circled Count: 45
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: ARKE
+  Circled Count: 2
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: JOLA
+  Circled Count: 25
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: KIBA
+  Circled Count: 26
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: KRIS
+  Circled Count: 1
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: MAKE
+  Circled Count: 5
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: RAKE
+  Circled Count: 41
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161122_BISC_BirdFlight, Location: SOKE
+  Circled Count: 36
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: ARKE
+  Circled Count: 8
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: JOLA
+  Circled Count: 33
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: KIBA
+  Circled Count: 41
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: KRIS
+  Circled Count: 2
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: MAKE
+  Circled Count: 4
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: RAKE
+  Circled Count: 37
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: SOKE
+  Circled Count: 53
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20161214_BISC_BirdFlight, Location: WEAR
+  Circled Count: 3
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: ARKE
+  Circled Count: 32
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: JOLA
+  Circled Count: 21
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: KIBA
+  Circled Count: 46
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: KRIS
+  Circled Count: 5
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: MAKE
+  Circled Count: 4
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: RAKE
+  Circled Count: 44
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170127_BISC_BirdFlight, Location: SOKE
+  Circled Count: 34
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: ARKE
+  Circled Count: 33
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: JOLA
+  Circled Count: 25
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: KIBA
+  Circled Count: 38
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: KRIS
+  Circled Count: 5
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: MAKE
+  Circled Count: 14
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: RAKE
+  Circled Count: 38
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: SOKE
+  Circled Count: 34
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170223_BISC_BirdFlight, Location: WEAR
+  Circled Count: 16
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: ARKE
+  Circled Count: 42
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: JOLA
+  Circled Count: 15
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: KIBA
+  Circled Count: 30
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: KRIS
+  Circled Count: 5
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: MAKE
+  Circled Count: 5
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: RAKE
+  Circled Count: 19
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: SOKE
+  Circled Count: 28
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170401_BISC_BirdFlight, Location: WEAR
+  Circled Count: 4
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: ARKE
+  Circled Count: 27
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: JOLA
+  Circled Count: 13
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: KIBA
+  Circled Count: 31
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: KRIS
+  Circled Count: 11
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: MAKE
+  Circled Count: 13
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: RAKE
+  Circled Count: 39
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: SOKE
+  Circled Count: 57
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170426_BISC_BirdFlight, Location: WEAR
+  Circled Count: 5
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: ARKE
+  Circled Count: 32
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: JOLA
+  Circled Count: 15
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: KIBA
+  Circled Count: 64
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: KRIS
+  Circled Count: 14
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: MAKE
+  Circled Count: 18
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: RAKE
+  Circled Count: 47
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: SOKE
+  Circled Count: 58
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170626_BISC_BirdFlight, Location: WEAR
+  Circled Count: 36
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: ARKE
+  Circled Count: 29
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: JOLA
+  Circled Count: 20
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: KIBA
+  Circled Count: 59
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: KRIS
+  Circled Count: 17
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: MAKE
+  Circled Count: 12
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: RAKE
+  Circled Count: 59
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: SOKE
+  Circled Count: 42
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20170725_BISC_BirdFlight, Location: WEAR
+  Circled Count: 23
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20171214_BISC_BirdFlight, Location: JOLA
+  Circled Count: 20
+  Uncircled Count: 19
+----------------------------------------
+Folder: 20180524_BISC_BirdFlight, Location: MAKE
+  Circled Count: 27
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20210113_BISC_BirdFlight, Location: WEAR
+  Circled Count: 5
+  Uncircled Count: 6
+----------------------------------------
+Folder: 20210323_BISC_BirdFlight, Location: MAKE
+  Circled Count: 19
+  Uncircled Count: 20
+----------------------------------------
+Folder: 20210722_BISC_BirdFlight, Location: KRIS
+  Circled Count: 18
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20210722_BISC_BirdFlight, Location: RAG4
+  Circled Count: 11
+  Uncircled Count: 0
+----------------------------------------
+Folder: 20210916_BISC_BirdFlight, Location: JOLA
+  Circled Count: 0
+  Uncircled Count: 30
+----------------------------------------
+Folder: 20220326_BISC_BirdFlight, Location: JOLA
+  Circled Count: 21
+  Uncircled Count: 22
+----------------------------------------
+Folder: 20220326_BISC_BirdFlight, Location: RAG4
+  Circled Count: 9
+  Uncircled Count: 10
+----------------------------------------
+Folder: 20220614_BISC_BirdFlight, Location: RAG4
+  Circled Count: 6
+  Uncircled Count: 7
+----------------------------------------
+Folder: 20230615_BISC_BirdFlight, Location: SOKE
+  Circled Count: 43
+  Uncircled Count: 44
+----------------------------------------

@@ -1,0 +1,4 @@
+Total Uncircled Count Discrepancy: 0
+
+Folders with differing uncircled counts between the two reports:
+

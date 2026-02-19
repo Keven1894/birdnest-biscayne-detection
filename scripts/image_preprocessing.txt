@@ -1,0 +1,64 @@
+## multiple circles
+import cv2
+import numpy as np
+import os
+from datetime import datetime 
+# Function to detect hand-drawn circles in different colors
+def detect_colored_circles(image_path, output_dir):
+    # Define the color ranges in RGB
+    colors = {
+        'yellow': {'lower': np.array([20, 100, 100], dtype=np.uint8),
+                   'upper': np.array([30, 255, 255], dtype=np.uint8),
+                   'class_id': 0},
+        'cyan':   {'lower': np.array([80, 100, 100], dtype=np.uint8),
+                   'upper': np.array([100, 255, 255], dtype=np.uint8),
+                   'class_id': 1},
+        'magenta':{'lower': np.array([140, 100, 100], dtype=np.uint8),
+                   'upper': np.array([160, 255, 255], dtype=np.uint8),
+                   'class_id': 2},
+        'blue':   {'lower': np.array([110, 100, 100], dtype=np.uint8),
+                   'upper': np.array([130, 255, 255], dtype=np.uint8),
+                   'class_id': 3}
+    }
+
+    # Load the image
+    image = cv2.imread(image_path)
+    hsv_image = cv2.cvtColor(image, cv2.COLOR_BGR2HSV)
+    annotations = []
+
+    # Check for each color
+    for color_name, color_info in colors.items():
+        mask = cv2.inRange(hsv_image, color_info['lower'], color_info['upper'])
+        contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+        
+        for contour in contours:
+            if cv2.contourArea(contour) > 1000:  # Area threshold to filter noise
+                x, y, w, h = cv2.boundingRect(contour)
+                x_center = (x + w / 2) / image.shape[1]
+                y_center = (y + h / 2) / image.shape[0]
+                width = w / image.shape[1]
+                height = h / image.shape[0]
+                annotations.append((color_info['class_id'], x_center, y_center, width, height))
+
+    # Write annotations to a file
+    annotation_file_name = os.path.basename(image_path).replace('.jpg', '.txt')
+    annotation_file_path = os.path.join(output_dir, annotation_file_name)
+    with open(annotation_file_path, 'w') as file:
+        for annotation in annotations:
+            file.write(" ".join(map(lambda x: f"{x:.6f}", annotation)) + '\n')
+
+    return f"{datetime.now()}Annotations saved to: {annotation_file_path}"
+
+# Path to the uploaded image with multiple hand-drawn circles
+base_folder_path = r'F:\2024\Coloniel_bird_Computer_vision\3-Data\Images\2024'
+
+# Walk through the directory tree starting from the base folder
+for root, dirs, files in os.walk(base_folder_path):
+    if 'Circle' in os.path.basename(root):
+        output_dir = os.path.join(root.replace('Circled', 'train'))
+        os.makedirs(output_dir, exist_ok=True)
+        for file in files:
+            if file.lower().endswith('.jpg'):
+                image_path = os.path.join(root, file)
+                result_message = detect_colored_circles(image_path, output_dir)
+                print(result_message)

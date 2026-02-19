@@ -1,0 +1,212 @@
+Total Circled Count Discrepancy: 1306
+
+Folders with differing circled counts between the two reports:
+
+Folder: 20140319_BISC_BirdFlight, Location: RAKE
+  Report 1 network - Circled Count: 42
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140116_BISC_BirdFlight, Location: SOKE
+  Report 1 network - Circled Count: 26
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140417_BISC_BirdFlight, Location: WEAR
+  Report 1 network - Circled Count: 20
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140926_BISC_BirdFlight, Location: RAKE
+  Report 1 network - Circled Count: 45
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140417_BISC_BirdFlight, Location: RAKE
+  Report 1 network - Circled Count: 44
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20141211_BISC_BirdFlight, Location: SOKE
+  Report 1 network - Circled Count: 38
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140116_BISC_BirdFlight, Location: WEAR
+  Report 1 network - Circled Count: 4
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20141211_BISC_BirdFlight, Location: MAKE
+  Report 1 network - Circled Count: 4
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140116_BISC_BirdFlight, Location: RAKE
+  Report 1 network - Circled Count: 53
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140722_BISC_BirdFlight, Location: ARKE
+  Report 1 network - Circled Count: 48
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140722_BISC_BirdFlight, Location: RAKE
+  Report 1 network - Circled Count: 38
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140212_BISC_BirdFlight, Location: ARKE
+  Report 1 network - Circled Count: 4
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20141211_BISC_BirdFlight, Location: ARKE
+  Report 1 network - Circled Count: 1
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140623_BISC_BirdFlight, Location: ARKE
+  Report 1 network - Circled Count: 29
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140212_BISC_BirdFlight, Location: JOLA
+  Report 1 network - Circled Count: 24
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20141211_BISC_BirdFlight, Location: RAKE
+  Report 1 network - Circled Count: 24
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140319_BISC_BirdFlight, Location: ARKE
+  Report 1 network - Circled Count: 12
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140827_BISC_BirdFlight, Location: SOKE
+  Report 1 network - Circled Count: 36
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140827_BISC_BirdFlight, Location: MAKE
+  Report 1 network - Circled Count: 7
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140926_BISC_BirdFlight, Location: ARKE
+  Report 1 network - Circled Count: 19
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140417_BISC_BirdFlight, Location: ARKE
+  Report 1 network - Circled Count: 26
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140417_BISC_BirdFlight, Location: JOLA
+  Report 1 network - Circled Count: 38
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140520_BISC_BirdFlight, Location: SOKE
+  Report 1 network - Circled Count: 29
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140827_BISC_BirdFlight, Location: ARKE
+  Report 1 network - Circled Count: 35
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140827_BISC_BirdFlight, Location: RAKE
+  Report 1 network - Circled Count: 35
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140116_BISC_BirdFlight, Location: ARKE
+  Report 1 network - Circled Count: 8
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140116_BISC_BirdFlight, Location: JOLA
+  Report 1 network - Circled Count: 22
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140722_BISC_BirdFlight, Location: JOLA
+  Report 1 network - Circled Count: 32
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20100527_BISC_BirdFlight, Location: JOLA
+  Report 1 network - Circled Count: 20
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140520_BISC_BirdFlight, Location: WEAR
+  Report 1 network - Circled Count: 23
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140520_BISC_BirdFlight, Location: RAKE
+  Report 1 network - Circled Count: 25
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20141211_BISC_BirdFlight, Location: JOLA
+  Report 1 network - Circled Count: 19
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140623_BISC_BirdFlight, Location: JOLA
+  Report 1 network - Circled Count: 26
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140722_BISC_BirdFlight, Location: SOKE
+  Report 1 network - Circled Count: 26
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140319_BISC_BirdFlight, Location: JOLA
+  Report 1 network - Circled Count: 37
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140926_BISC_BirdFlight, Location: JOLA
+  Report 1 network - Circled Count: 30
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140212_BISC_BirdFlight, Location: SOKE
+  Report 1 network - Circled Count: 28
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140623_BISC_BirdFlight, Location: SOKE
+  Report 1 network - Circled Count: 26
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140722_BISC_BirdFlight, Location: WEAR
+  Report 1 network - Circled Count: 5
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140827_BISC_BirdFlight, Location: JOLA
+  Report 1 network - Circled Count: 30
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140212_BISC_BirdFlight, Location: WEAR
+  Report 1 network - Circled Count: 4
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140212_BISC_BirdFlight, Location: RAKE
+  Report 1 network - Circled Count: 38
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140319_BISC_BirdFlight, Location: SOKE
+  Report 1 network - Circled Count: 41
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20141211_BISC_BirdFlight, Location: WEAR
+  Report 1 network - Circled Count: 4
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140623_BISC_BirdFlight, Location: WEAR
+  Report 1 network - Circled Count: 8
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140623_BISC_BirdFlight, Location: RAKE
+  Report 1 network - Circled Count: 44
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140520_BISC_BirdFlight, Location: ARKE
+  Report 1 network - Circled Count: 14
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140926_BISC_BirdFlight, Location: SOKE
+  Report 1 network - Circled Count: 38
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140417_BISC_BirdFlight, Location: SOKE
+  Report 1 network - Circled Count: 32
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140926_BISC_BirdFlight, Location: MAKE
+  Report 1 network - Circled Count: 7
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140520_BISC_BirdFlight, Location: JOLA
+  Report 1 network - Circled Count: 25
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
+Folder: 20140319_BISC_BirdFlight, Location: WEAR
+  Report 1 network - Circled Count: 13
+  Report 2 harddrive - Circled Count: 0
+----------------------------------------
