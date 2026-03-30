@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BirdNest Detection - FIU GIS Center</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        padding: 20px;
+      }
+      .container { max-width: 1000px; margin: 0 auto; }
+      .header {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+        margin-bottom: 30px;
+        text-align: center;
+      }
+      .header h1 {
+        color: #2c3e50;
+        font-size: 2.2em;
+        margin-bottom: 10px;
+      }
+      .header .subtitle {
+        color: #7f8c8d;
+        font-size: 1.1em;
+        margin-bottom: 15px;
+      }
+      .model-badge {
+        display: inline-block;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-size: 0.9em;
+        font-weight: 500;
+      }
+      .project-info {
+        margin-top: 20px;
+        text-align: left;
+        border-top: 2px solid #e0e7ff;
+        padding-top: 20px;
+        position: relative;
+      }
+      .project-info-content {
+        max-height: 380px;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+        position: relative;
+      }
+      .project-info-content.expanded {
+        max-height: 2000px;
+        overflow-y: visible;
+      }
+      .project-info-content:not(.expanded)::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 100px;
+        background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0.95) 60%, white);
+        pointer-events: none;
+      }
+      .expand-toggle {
+        margin-top: 15px;
+        padding: 10px 20px;
+        background: #f8f9ff;
+        border: 1px solid #e0e7ff;
+        border-radius: 8px;
+        cursor: pointer;
+        color: #667eea;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        display: inline-block;
+        text-align: center;
+      }
+      .expand-toggle:hover {
+        background: #f0f2ff;
+        border-color: #667eea;
+      }
+      #toggleIcon {
+        display: inline-block;
+        transition: transform 0.3s ease;
+        font-size: 1.2em;
+      }
+      #toggleIcon.expanded {
+        transform: rotate(180deg);
+      }
+      .info-section {
+        margin-bottom: 20px;
+      }
+      .info-section h3 {
+        color: #667eea;
+        font-size: 1.1em;
+        margin-bottom: 10px;
+      }
+      .info-section p, .info-section ul {
+        color: #555;
+        font-size: 0.95em;
+        line-height: 1.6;
+      }
+      .info-section ul {
+        list-style: none;
+        padding-left: 0;
+      }
+      .info-section ul li {
+        padding: 4px 0;
+        padding-left: 20px;
+        position: relative;
+      }
+      .info-section ul li:before {
+        content: "▸";
+        position: absolute;
+        left: 0;
+        color: #667eea;
+      }
+      .upload-card {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+        margin-bottom: 30px;
+      }
+      .upload-card h2 {
+        color: #2c3e50;
+        margin-bottom: 20px;
+        font-size: 1.5em;
+      }
+      .file-input-wrapper {
+        position: relative;
+        margin-bottom: 20px;
+      }
+      .file-drop-zone {
+        display: block;
+        width: 100%;
+        padding: 40px 20px;
+        border: 3px dashed #667eea;
+        border-radius: 12px;
+        background: #f8f9ff;
+        cursor: pointer;
+        text-align: center;
+        transition: all 0.3s ease;
+      }
+      .file-drop-zone:hover {
+        border-color: #764ba2;
+        background: #f0f2ff;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+      }
+      .file-drop-zone.drag-over {
+        border-color: #764ba2;
+        background: #e8f0ff;
+        border-style: solid;
+      }
+      .drop-zone-content {
+        /* Allow click events to bubble up to label */
+      }
+      .upload-icon {
+        font-size: 3em;
+        margin-bottom: 10px;
+      }
+      .drop-zone-text {
+        font-size: 1.1em;
+        color: #2c3e50;
+        margin-bottom: 8px;
+      }
+      .drop-zone-text strong {
+        color: #667eea;
+      }
+      .file-hint {
+        font-size: 0.9em;
+        color: #7f8c8d;
+        margin-top: 8px;
+      }
+      .selected-file {
+        margin-top: 12px;
+        padding: 8px 12px;
+        background: #667eea;
+        color: white;
+        border-radius: 6px;
+        font-weight: 600;
+        display: none;
+      }
+      button[type="submit"] {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 14px 32px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 1.1em;
+        font-weight: 600;
+        transition: transform 0.2s, box-shadow 0.2s;
+        width: 100%;
+      }
+      button[type="submit"]:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+      }
+      button[type="submit"]:active {
+        transform: translateY(0);
+      }
+      button[type="submit"]:disabled {
+        background: #9bbcf2;
+        cursor: not-allowed;
+        transform: none;
+      }
+      .loader {
+        display: none;
+        margin-top: 15px;
+        text-align: center;
+        color: #667eea;
+        font-weight: 600;
+      }
+      .error {
+        background: #ffeaea;
+        border: 1px solid #ffb3b3;
+        padding: 15px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        color: #c0392b;
+      }
+      .results-card {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+      }
+      .results-card h2 {
+        color: #2c3e50;
+        margin-bottom: 20px;
+        font-size: 1.5em;
+      }
+      .summary-box {
+        background: linear-gradient(135deg, #e8f4f8 0%, #f0f8ff 100%);
+        padding: 15px 20px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        border-left: 4px solid #667eea;
+      }
+      .summary-box strong {
+        color: #2c3e50;
+        font-size: 1.1em;
+      }
+      .summary-box .count {
+        color: #667eea;
+        font-size: 1.3em;
+        font-weight: bold;
+      }
+      .image-container {
+        margin: 20px 0;
+        text-align: center;
+      }
+      .image-container img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+      }
+      .download-links {
+        display: flex;
+        gap: 15px;
+        margin-top: 20px;
+        flex-wrap: wrap;
+      }
+      .download-btn {
+        flex: 1;
+        min-width: 200px;
+        display: inline-block;
+        padding: 12px 24px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        text-align: center;
+        font-weight: 600;
+        transition: transform 0.2s, box-shadow 0.2s;
+      }
+      .download-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+      }
+      .footer {
+        text-align: center;
+        color: white;
+        margin-top: 40px;
+        font-size: 0.9em;
+        opacity: 0.9;
+      }
+      @media (max-width: 768px) {
+        .header h1 { font-size: 1.6em; }
+        .download-links { flex-direction: column; }
+        .download-btn { min-width: 100%; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>🦅 BirdNest Detection System</h1>
+        <div class="subtitle">Automated Colonial Bird Nest Monitoring</div>
+        <div class="model-badge">FIU GIS Center BirdNest Project - Latest Model</div>
+        
+        <div class="project-info">
+          <div class="project-info-content" id="projectInfoContent">
+            <div class="info-section">
+            <h3>📋 Project Background</h3>
+            <p>
+              The South Florida/Caribbean Inventory and Monitoring Network (SFCN) has monitored 
+              colonial nesting birds in Biscayne National Park since 2010 using low-level aerial 
+              photography. This deep learning model automates nest detection to increase monitoring 
+              efficiency and standardize detection across observers.
+            </p>
+          </div>
+          
+          <div class="info-section">
+            <h3>📊 Dataset</h3>
+            <ul>
+              <li><strong>Time Range:</strong> 2010–2024 (15 years)</li>
+              <li><strong>Total Locations:</strong> 866 monitoring sites</li>
+              <li><strong>Annotated Images:</strong> ~19,786 circled images</li>
+              <li><strong>Training Labels:</strong> ~16,330 YOLO format annotations</li>
+              <li><strong>Classes:</strong> occupied, eggs, chicks, non-occupied</li>
+            </ul>
+          </div>
+          
+          <div class="info-section">
+            <h3>🎯 Model Performance</h3>
+            <ul>
+              <li><strong>Architecture:</strong> YOLOv5s6 (normalized dataset)</li>
+              <li><strong>Best mAP@0.5:</strong> ~0.44 (curated dataset)</li>
+              <li><strong>Occupied Nests:</strong> ~62% recall at lower confidence thresholds</li>
+              <li><strong>Training:</strong> AWS SageMaker (ml.g5.12xlarge, 50 epochs)</li>
+            </ul>
+          </div>
+          
+          <div class="info-section">
+            <h3>✅ Current Status</h3>
+            <p>
+              <strong>Model Deployed:</strong> May 2025 (normalized dataset, 04192025_normalized_m)<br>
+              <strong>Deliverables:</strong> Dataset, trained models, evaluation reports, and web interface completed<br>
+              <strong>Next Steps:</strong> Dataset publication via FIU Envistor → Pelican → Dataverse (FAIR metadata)
+            </p>
+          </div>
+          </div>
+          
+          <div class="expand-toggle" onclick="toggleProjectInfo()">
+            <span id="toggleIcon">⬇️</span> <span id="toggleText">Show More</span>
+          </div>
+        </div>
+      </div>
+
+      {% if error %}
+        <div class="error"><b>Error:</b> {{ error }}</div>
+      {% endif %}
+
+      <div class="upload-card">
+        <h2>📤 Upload Aerial Image</h2>
+        <form method="post" enctype="multipart/form-data" onsubmit="onSubmit()" id="uploadForm">
+          <div class="file-input-wrapper">
+            <label for="fileInput" class="file-drop-zone" id="dropZone">
+              <div class="drop-zone-content">
+                <div class="upload-icon">📁</div>
+                <div class="drop-zone-text">
+                  <strong>Click to select</strong> or drag & drop an image here
+                </div>
+                <div class="file-hint">
+                  JPG or PNG aerial photograph (max 32MB)
+                </div>
+                <div id="fileName" class="selected-file"></div>
+              </div>
+            </label>
+            <input type="file" name="file" id="fileInput" accept=".jpg,.jpeg,.png" required style="display: none;" />
+          </div>
+          <button type="submit" id="submitBtn">🔍 Analyze Image</button>
+          <div class="loader" id="loader">Running inference…</div>
+        </form>
+      </div>
+
+      {% if processed_image_url %}
+        <div class="results-card">
+          <h2>✅ Detection Results</h2>
+          
+          <div class="summary-box">
+            <strong>Number of Detections:</strong> 
+            <span class="count">{{ summary.num_detections }}</span>
+            {% if summary.num_detections > 0 %}
+            nest(s) identified
+            {% else %}
+            No nests detected in this image
+            {% endif %}
+          </div>
+
+          <div class="image-container">
+            <img src="{{ processed_image_url }}" alt="Labeled detection results" />
+          </div>
+
+          <div class="download-links">
+            <a href="{{ processed_image_url }}" download class="download-btn">
+              ⬇️ Download Labeled Image
+            </a>
+            <a href="{{ json_url }}" download class="download-btn">
+              📄 Download JSON Results
+            </a>
+          </div>
+        </div>
+      {% endif %}
+
+      <div class="footer">
+        <p>Florida International University - GIS Center</p>
+        <p>Biscayne National Park Colonial Bird Monitoring Project</p>
+      </div>
+    </div>
+
+    <script>
+      const fileInput = document.getElementById('fileInput');
+      const dropZone = document.getElementById('dropZone');
+      const fileName = document.getElementById('fileName');
+      const submitBtn = document.getElementById('submitBtn');
+
+      // Show selected file name
+      fileInput.addEventListener('change', function(e) {
+        if (e.target.files.length > 0) {
+          fileName.textContent = '✓ ' + e.target.files[0].name;
+          fileName.style.display = 'block';
+        } else {
+          fileName.style.display = 'none';
+        }
+      });
+
+      // Drag and drop handlers
+      ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+        dropZone.addEventListener(eventName, preventDefaults, false);
+      });
+
+      function preventDefaults(e) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+
+      ['dragenter', 'dragover'].forEach(eventName => {
+        dropZone.addEventListener(eventName, () => {
+          dropZone.classList.add('drag-over');
+        }, false);
+      });
+
+      ['dragleave', 'drop'].forEach(eventName => {
+        dropZone.addEventListener(eventName, () => {
+          dropZone.classList.remove('drag-over');
+        }, false);
+      });
+
+      dropZone.addEventListener('drop', function(e) {
+        const dt = e.dataTransfer;
+        const files = dt.files;
+        if (files.length > 0) {
+          fileInput.files = files;
+          fileName.textContent = '✓ ' + files[0].name;
+          fileName.style.display = 'block';
+        }
+      });
+
+      function onSubmit() {
+        submitBtn.disabled = true;
+        document.getElementById('loader').style.display = 'block';
+      }
+
+      function toggleProjectInfo() {
+        const content = document.getElementById('projectInfoContent');
+        const icon = document.getElementById('toggleIcon');
+        const text = document.getElementById('toggleText');
+        
+        if (content.classList.contains('expanded')) {
+          content.classList.remove('expanded');
+          icon.classList.remove('expanded');
+          icon.textContent = '⬇️';
+          text.textContent = 'Show More';
+        } else {
+          content.classList.add('expanded');
+          icon.classList.add('expanded');
+          icon.textContent = '⬆️';
+          text.textContent = 'Show Less';
+        }
+      }
+    </script>
+  </body>
+</html>
+
+

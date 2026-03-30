@@ -1,0 +1,14 @@
+Flask>=3.0.0
+Werkzeug>=3.0.0
+ultralytics>=8.1.0
+Pillow>=10.0.0
+numpy>=1.24.0
+torch>=2.0.0
+
+# Production WSGI server for Windows
+waitress>=3.0.0
+
+# Optional: IIS wfastcgi integration (uncomment if using wfastcgi)
+# wfastcgi>=3.0.0
+
+

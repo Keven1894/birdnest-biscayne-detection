@@ -1,8 +1,19 @@
-# Internal project documentation (proposals, presentations, evaluation drafts)
+# Internal project documentation
 project_docs/
 
-# YOLO annotation label files (large dataset files - stored in Dataverse)
-# Note: annotations live in 1_Survey_Images/annotations/ which is not part of this repo
+# Dataverse metadata (managed separately, not part of source code)
+dataverse_metadata.json
+
+# Model weights - too large for git; download from Dataverse (see model/README.md)
+*.pt
+*.pth
+webapp/models/best.pt
+webapp/models_cache/
+
+# Static inference result cache
+webapp/static/results/
+
+# YOLO annotation label files (large dataset - stored in Dataverse/Pelican)
 1_Survey_Images/annotations/**/*.txt
 
 # OS-generated files

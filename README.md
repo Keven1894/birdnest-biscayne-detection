@@ -13,25 +13,34 @@ This repository is part of the FIU GIS Center / Coloniel Bird Computer Vision pr
 ```
 birdnest-biscayne-detection/
 ├── notebooks/
-│   ├── birdnestcv.ipynb                # Initial CV experiments
-│   ├── birdnestcv_1.ipynb              # Updated detection pipeline
-│   ├── data_preprocessing.ipynb        # Image validation, label verification, split generation
-│   ├── data_preprocessing_new.ipynb    # Updated preprocessing with quality checks
-│   └── Final_code.ipynb                # Final consolidated training and inference code
+│   ├── 01_data_preprocessing.ipynb     # Label generation from circled images (OpenCV → YOLO)
+│   ├── 02_model_training.ipynb         # YOLOv5 training and inference (final run)
+│   └── archive/                        # Earlier development versions
 │
 ├── scripts/
-│   ├── image_preprocessing.txt         # Preprocessing instructions
-│   └── 0-fromKeven/                    # File integrity and comparison utilities
-│       ├── fileCheck.py                # Verify image-label file pairs
-│       ├── fileCheck_onlyName.py       # Filename consistency check
-│       ├── fileCheck_wrongName.py      # Identify misnamed files
-│       ├── filesCompare.py             # Compare file sets between directories
-│       ├── filesCompare_uncircled.py   # Compare annotated vs. unannotated image sets
-│       ├── fileSum.py                  # Summary statistics of the dataset
-│       └── mismatched.py               # Identify mismatched records
+│   └── image_preprocessing.txt         # Image preprocessing notes and instructions
 │
+├── webapp/                             # Flask inference demo (local deployment)
+│   ├── app.py                          # Flask app entry point
+│   ├── predictor.py                    # YOLOv5 inference wrapper
+│   ├── requirements.txt                # Webapp dependencies
+│   ├── run_waitress.py                 # Production server launcher (Waitress)
+│   ├── templates/index.html            # Upload + results UI
+│   └── models/README.md               # Instructions for downloading model weights
+│
+├── model/
+│   ├── config/
+│   │   ├── hyp.yaml                    # Training hyperparameters
+│   │   └── opt.yaml                    # Training options (final run)
+│   ├── evaluation/
+│   │   ├── results.csv                 # Per-epoch training metrics
+│   │   ├── results.png                 # Training curves
+│   │   ├── confusion_matrix.png
+│   │   ├── F1_curve.png, PR_curve.png, P_curve.png, R_curve.png
+│   └── README.md                       # Model weights download link (Dataverse)
+│
+├── requirements.txt                    # Top-level dependencies (notebooks + training)
 ├── DATA_DICTIONARY.md                  # Field and class definitions
-├── dataverse_metadata.json             # Dataverse-compatible metadata record
 └── README.md                           # This file
 ```
 
